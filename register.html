@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>งานฝึก - สมัครสมาชิกโรงหนัง</title>
+</head>
+<body style="background-color:white; color:black; font-family:sans-serif;">
+  <p align="center">(งานฝึกในวิชาเรียน ห้ามกรอกข้อมูลจริง)</p>
+  <h1 align="center" style="color:#b8860b;"> ดาวจอเงิน ซีนีมา</h1>
+  <h3 align="center">สมัครสมาชิก</h3>
+
+  <form id="registerForm">
+    <table align="center" cellpadding="8">
+      <tr><td>ชื่อ *</td><td><input type="text" required></td></tr>
+      <tr><td>นามสกุล *</td><td><input type="text" required></td></tr>
+      <tr><td>เบอร์มือถือ *</td>
+          <td><input type="tel" pattern="0[0-9]{9}" title="ตัวเลข 10 หลัก" required></td></tr>
+      <tr><td>อีเมล *</td><td><input type="email" required></td></tr>
+      <tr><td>วันเกิด *</td><td><input type="date" required></td></tr>
+      <tr><td>เพศ</td>
+          <td>
+            <input type="radio" name="gender"> ชาย
+            <input type="radio" name="gender"> หญิง
+            <input type="radio" name="gender" checked> ไม่ระบุ
+          </td></tr>
+      <tr><td>สาขาที่ไปบ่อย *</td>
+          <td>
+            <select required>
+              <option value="">-- เลือกสาขา --</option>
+              <option>สาขากลางเมือง</option>
+              <option>สาขาริมน้ำ</option>
+              <option>สาขามหาวิทยาลัย</option>
+            </select>
+          </td></tr>
+      <tr><td>แนวหนังที่ชอบ</td>
+          <td>
+            <input type="checkbox"> แอ็กชัน
+            <input type="checkbox"> ตลก
+            <input type="checkbox"> สยองขวัญ
+            <input type="checkbox"> แอนิเมชัน
+          </td></tr>
+      <tr><td>รหัสผ่าน *</td><td><input type="password" id="password" minlength="6" required></td></tr>
+      <tr><td>ยืนยันรหัสผ่าน *</td><td><input type="password" id="confirm" required></td></tr>
+      <tr><td></td><td><input type="checkbox" required> ยอมรับเงื่อนไข *</td></tr>
+      <tr><td></td><td><button type="submit">สมัครสมาชิก</button></td></tr>
+    </table>
+  </form>
+  <script src="index.js"></script>
+</body>
+</html>
