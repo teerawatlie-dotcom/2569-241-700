@@ -33,7 +33,6 @@ const nickname = ''
 if (!nickname) {
   console.log('ยังไม่ได้ใส่ชื่อเล่น')
 }
-
 const calculateGrade = (point) => {
   if (point >= 90) {
     return 'A'
@@ -63,3 +62,18 @@ switch (day) {
   default:
     console.log('Invalid day')
 }
+let round = 0
+while (round < 3) {
+  console.log('round', round)
+  round++
+}
+for (let n = 1; n <= 12; n++) {
+  console.log(`2 x ${n} = ${2 * n}`)
+}
+let evenCount = 0
+for (let n = 1; n <= 20; n++) {
+  if (n % 2 === 0) {
+    evenCount++
+  }
+}
+console.log('เลขคู่ 1-20 มี', evenCount, 'ตัว')
